@@ -18,12 +18,25 @@
 
 ### 👋 About Me
 
-I'm **Rishikesh Dubey**, an undergraduate **Full-Stack Developer** from India focused on building fast, reliable, and user-centric web applications with the **MERN stack** (`React 19`, `Node.js`, `Express 5`, `MongoDB`).
-
-- 🔭 **Currently building:** Full-stack web platforms with clean UI, secure JWT auth, and automated cloud deployments.
-- 🛠️ **Core focus:** REST APIs, role-based access control, responsive React interfaces, and production hosting on Vercel & Render.
-- 🤝 **Open to:** Internships, freelance full-stack projects, and open-source collaboration.
-- 📫 **Reach me:** [Rishikeshdubey353@gmail.com](mailto:Rishikeshdubey353@gmail.com)
+<table>
+  <tr>
+    <td width="220" align="center">
+      <img src="./assets/avatar-viral.gif" width="200" alt="Rishikesh Dubey — Cyber HUD Portrait" />
+    </td>
+    <td>
+      <p>
+        I'm <strong>Rishikesh Dubey</strong>, an undergraduate <strong>Frontend Developer</strong> from India focused on crafting clean, responsive web experiences with <strong>HTML5, CSS3, JavaScript, React</strong>, and <strong>Git &amp; GitHub</strong> — backed by foundational skills in <strong>Node.js, Express, MongoDB, and Data Tools</strong>.
+      </p>
+      <ul>
+        <li>🔭 <strong>Currently building:</strong> Interactive React UIs and full-stack web apps deployed on Vercel &amp; Render.</li>
+        <li>🛠️ <strong>Core strengths:</strong> HTML5, CSS3, JavaScript (ES6+), React, Git &amp; GitHub.</li>
+        <li>🌱 <strong>Exploring:</strong> Backend APIs, databases, and Python/data tooling.</li>
+        <li>🤝 <strong>Open to:</strong> Frontend internships, freelance web projects, and open-source collaboration.</li>
+        <li>📫 <strong>Reach me:</strong> <a href="mailto:Rishikeshdubey353@gmail.com">Rishikeshdubey353@gmail.com</a></li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
