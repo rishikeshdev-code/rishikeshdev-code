@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="205" viewBox="0 0 430 205" fill="none">
+  <rect width="430" height="205" rx="16" fill="#0D1117" stroke="#1E293B"/>
+  <rect x="24" y="20" width="52" height="4" rx="2" fill="#34D399"/>
+  <text x="24" y="54" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">FoodFusion</text>
+  <text x="406" y="50" text-anchor="end" font-family="Consolas, monospace" font-size="11" font-weight="600" fill="#34D399">Live on Vercel ↗</text>
+  <text x="24" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#94A3B8">Gourmet food ordering &amp; OTP checkout app</text>
+  <text x="24" y="110" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#94A3B8">with a protected Admin Database Portal.</text>
+  <rect x="24" y="138" width="76" height="24" rx="12" fill="#0F172A" stroke="#1E293B"/><text x="62.0" y="154" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#CBD5E1">React 19</text><rect x="108" y="138" width="54" height="24" rx="12" fill="#0F172A" stroke="#1E293B"/><text x="135.0" y="154" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#CBD5E1">Vite</text><rect x="170" y="138" width="69" height="24" rx="12" fill="#0F172A" stroke="#1E293B"/><text x="204.5" y="154" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#CBD5E1">Node.js</text><rect x="247" y="138" width="69" height="24" rx="12" fill="#0F172A" stroke="#1E293B"/><text x="281.5" y="154" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#CBD5E1">MongoDB</text>
+  <text x="24" y="186" font-family="Consolas, monospace" font-size="11" fill="#64748B">Click to open repository</text>
+</svg>
