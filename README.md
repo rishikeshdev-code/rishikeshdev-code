@@ -29,16 +29,20 @@
 
 <table>
   <tr>
-    <td width="360" align="center">
-      <img src="./assets/avatar-viral.gif?v=6" width="340" alt="Rishikesh Dubey — Cyber Line-Art Portrait" />
+    <td width="38%" align="center">
+      <img src="./assets/avatar-viral.gif?v=8" width="320" alt="Rishikesh Dubey — Cyber Line-Art Portrait" />
     </td>
-    <td align="center">
+    <td width="62%" align="center">
       <a href="mailto:Rishikeshdubey353@gmail.com">
-        <img src="./assets/about-card.svg?v=6" width="100%" alt="About Rishikesh Dubey — Animated Typography" />
+        <img src="./assets/about-card.svg?v=8" width="100%" alt="About Rishikesh Dubey — Animated Typography" />
       </a>
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <img src="./assets/highlights-card.svg?v=8" width="100%" alt="Engineering Highlights" />
+</p>
 
 ---
 
@@ -80,7 +84,7 @@
 ### 🐍 Contribution Activity
 
 <p align="center">
-  <img src="./assets/snake-cyber.svg?v=7" width="100%" alt="Cyber Contribution Serpent" />
+  <img src="./assets/snake-cyber.svg?v=8" width="100%" alt="Cyber Contribution Serpent" />
 </p>
 
 ---
