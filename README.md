@@ -46,12 +46,12 @@
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/rishikeshdev-code/CampusFix">
-        <img src="./assets/project-campusfix.svg" width="100%" alt="CampusFix Project Card" />
+        <img src="./assets/project-campusfix.svg?v=2" width="100%" alt="CampusFix Project Card" />
       </a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/rishikeshdev-code/FoodFusion">
-        <img src="./assets/project-foodfusion.svg" width="100%" alt="FoodFusion Project Card" />
+        <img src="./assets/project-foodfusion.svg?v=2" width="100%" alt="FoodFusion Project Card" />
       </a>
     </td>
   </tr>
