@@ -28,7 +28,7 @@
 ### 👋 About Me
 
 <p align="center">
-  <img src="./assets/avatar-viral.gif?v=11" width="320" alt="Rishikesh Dubey — Cyber Line-Art Portrait" />
+  <img src="./assets/avatar-viral.gif?v=12" width="320" alt="Rishikesh Dubey — Cyber Line-Art Portrait" />
   &nbsp;
   <a href="mailto:Rishikeshdubey353@gmail.com">
     <img src="./assets/about-card.svg?v=11" width="530" alt="About Rishikesh Dubey — Animated Typography" />
