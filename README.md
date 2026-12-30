@@ -84,7 +84,7 @@
 ### 🐍 Contribution Activity
 
 <p align="center">
-  <img src="./assets/snake-cyber.svg?v=8" width="100%" alt="Cyber Contribution Serpent" />
+  <img src="./assets/snake-cyber.svg?v=9" width="100%" alt="Cyber Contribution Serpent" />
 </p>
 
 ---
