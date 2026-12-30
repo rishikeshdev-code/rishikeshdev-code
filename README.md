@@ -29,26 +29,13 @@
 
 <table>
   <tr>
-    <td width="300" align="center">
-      <img src="./assets/avatar-viral.gif?v=5" width="270" alt="Rishikesh Dubey — Monochrome Line-Art Portrait" />
+    <td width="360" align="center">
+      <img src="./assets/avatar-viral.gif?v=6" width="340" alt="Rishikesh Dubey — Cyber Line-Art Portrait" />
     </td>
-    <td>
-      <p>
-        I'm <strong>Rishikesh Dubey</strong>, an undergraduate <strong>Frontend Developer</strong> from India focused on crafting clean, responsive web experiences with <strong>HTML5, CSS3, JavaScript, React</strong>, and <strong>Git &amp; GitHub</strong> — backed by foundational skills in <strong>Node.js, Express, MongoDB, and Data Tools</strong>.
-      </p>
-      <ul>
-        <li>🔭 <strong>Currently building:</strong> Interactive React UIs and full-stack web apps deployed on Vercel &amp; Render.</li>
-        <li>🛠️ <strong>Core strengths:</strong> HTML5, CSS3, JavaScript (ES6+), React, Git &amp; GitHub.</li>
-        <li>🌱 <strong>Exploring:</strong> Backend APIs, databases, and Python/data tooling.</li>
-        <li>🤝 <strong>Open to:</strong> Frontend internships, freelance web projects, and open-source collaboration.</li>
-        <li>📫 <strong>Reach me:</strong> <a href="mailto:Rishikeshdubey353@gmail.com">Rishikeshdubey353@gmail.com</a></li>
-      </ul>
-      <p>
-        <strong>Next Up:</strong>
-        <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Next.js-0F172A?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
-      </p>
+    <td align="center">
+      <a href="mailto:Rishikeshdubey353@gmail.com">
+        <img src="./assets/about-card.svg?v=6" width="100%" alt="About Rishikesh Dubey — Animated Typography" />
+      </a>
     </td>
   </tr>
 </table>
