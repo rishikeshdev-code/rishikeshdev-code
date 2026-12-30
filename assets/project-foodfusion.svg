@@ -1,10 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="430" height="205" viewBox="0 0 430 205" fill="none">
-  <rect width="430" height="205" rx="16" fill="#0D1117" stroke="#1E293B"/>
-  <rect x="24" y="20" width="52" height="4" rx="2" fill="#34D399"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="210" viewBox="0 0 430 210" fill="none">
+  <defs>
+    <linearGradient id="grad-foodfusion" x1="0" y1="0" x2="430" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.8"/>
+    </linearGradient>
+  </defs>
+  <rect width="430" height="210" rx="16" fill="#0D1117"/>
+  <rect x="0.5" y="0.5" width="429" height="209" rx="15.5" stroke="url(#grad-foodfusion)"/>
+  <circle cx="390" cy="36" r="55" fill="#34D399" opacity="0.06"/>
+
+  <rect x="24" y="20" width="56" height="4" rx="2" fill="#34D399"/>
   <text x="24" y="54" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">FoodFusion</text>
-  <text x="406" y="50" text-anchor="end" font-family="Consolas, monospace" font-size="11" font-weight="600" fill="#34D399">Live on Vercel ↗</text>
+
+  <!-- Live pill -->
+  <rect x="296" y="32" width="110" height="24" rx="12" fill="#0B1220" stroke="#1E293B"/>
+  <circle cx="310" cy="44" r="3.5" fill="#34D399"/>
+  <text x="320" y="48" font-family="Consolas, monospace" font-size="10.5" font-weight="600" fill="#34D399">Live on Vercel ↗</text>
+
   <text x="24" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#94A3B8">Gourmet food ordering &amp; OTP checkout app</text>
   <text x="24" y="110" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#94A3B8">with a protected Admin Database Portal.</text>
-  <rect x="24" y="138" width="76" height="24" rx="12" fill="#0F172A" stroke="#1E293B"/><text x="62.0" y="154" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#CBD5E1">React 19</text><rect x="108" y="138" width="54" height="24" rx="12" fill="#0F172A" stroke="#1E293B"/><text x="135.0" y="154" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#CBD5E1">Vite</text><rect x="170" y="138" width="69" height="24" rx="12" fill="#0F172A" stroke="#1E293B"/><text x="204.5" y="154" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#CBD5E1">Node.js</text><rect x="247" y="138" width="69" height="24" rx="12" fill="#0F172A" stroke="#1E293B"/><text x="281.5" y="154" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#CBD5E1">MongoDB</text>
-  <text x="24" y="186" font-family="Consolas, monospace" font-size="11" fill="#64748B">Click to open repository</text>
+  <rect x="24" y="136" width="78" height="24" rx="12" fill="#0B1220" stroke="#1E293B"/><text x="63.0" y="152" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">React 19</text><rect x="110" y="136" width="56" height="24" rx="12" fill="#0B1220" stroke="#1E293B"/><text x="138.0" y="152" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">Vite</text><rect x="174" y="136" width="71" height="24" rx="12" fill="#0B1220" stroke="#1E293B"/><text x="209.5" y="152" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">Node.js</text><rect x="253" y="136" width="71" height="24" rx="12" fill="#0B1220" stroke="#1E293B"/><text x="288.5" y="152" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">MongoDB</text>
+  <text x="24" y="188" font-family="Consolas, monospace" font-size="11" fill="#64748B">github.com/rishikeshdev-code/FoodFusion</text>
 </svg>
