@@ -1,0 +1,83 @@
+name: Update Profile Stats SVG
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh stats-card.svg
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: rishikeshdev-code
+        run: |
+          python - << 'EOF'
+          import json, os, urllib.request
+          from html import escape
+
+          user = os.environ["GH_USER"]
+          headers = {"User-Agent": "gh-stats-updater", "Authorization": f"Bearer {os.environ['GH_TOKEN']}"}
+          def get(url):
+              with urllib.request.urlopen(urllib.request.Request(url, headers=headers)) as r:
+                  return json.loads(r.read().decode())
+
+          u = get(f"https://api.github.com/users/{user}")
+          repos = get(f"https://api.github.com/users/{user}/repos?per_page=100")
+          src = [r for r in repos if not r["fork"]]
+          stars = sum(r["stargazers_count"] for r in repos)
+
+          langs = {}
+          for r in repos:
+              for k, v in get(r["languages_url"]).items():
+                  langs[k] = langs.get(k, 0) + v
+          total = sum(langs.values()) or 1
+          top = sorted(langs.items(), key=lambda x: x[1], reverse=True)[:5]
+          colors = {"JavaScript": "#F1E05A", "TypeScript": "#3178C6", "HTML": "#E34C26", "CSS": "#563D7C", "Python": "#3572A5"}
+
+          bars, legends, cx = [], [], 32.0
+          for i, (lang, b) in enumerate(top):
+              pct = b / total * 100
+              w = max(4.0, b / total * 836)
+              c = colors.get(lang, "#94A3B8")
+              bars.append(f'<rect x="{cx:.1f}" y="176" width="{w:.1f}" height="12" fill="{c}"/>')
+              cx += w
+              lx = 32 + i * 165
+              legends.append(f'<circle cx="{lx+6}" cy="212" r="5" fill="{c}"/><text x="{lx+18}" y="216" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#CBD5E1">{escape(lang)} ({pct:.1f}%)</text>')
+
+          metrics = [("Source Repos", str(len(src)), "#38BDF8"), ("Total Stars", str(stars), "#FBBF24"), ("Followers", str(u["followers"]), "#34D399"), ("Following", str(u["following"]), "#818CF8")]
+          cards = "".join(f'<rect x="{32+i*213}" y="62" width="197" height="78" rx="12" fill="#0B1220" stroke="#1E293B"/><text x="{50+i*213}" y="94" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="800" fill="{c}">{v}</text><text x="{50+i*213}" y="120" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#94A3B8">{l}</text>' for i, (l, v, c) in enumerate(metrics))
+
+          svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="244" viewBox="0 0 900 244" fill="none">
+            <rect width="900" height="244" rx="16" fill="#0D1117" stroke="#1E293B"/>
+            <text x="32" y="38" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">GitHub Snapshot — @{escape(user)}</text>
+            <text x="868" y="38" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#64748B">Auto-updated via GitHub Actions</text>
+            {cards}
+            <text x="32" y="164" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#94A3B8">LANGUAGE DISTRIBUTION</text>
+            <clipPath id="bar-clip"><rect x="32" y="176" width="836" height="12" rx="6"/></clipPath>
+            <g clip-path="url(#bar-clip)"><rect x="32" y="176" width="836" height="12" fill="#1E293B"/>{"".join(bars)}</g>
+            {"".join(legends)}
+          </svg>'''
+          os.makedirs("assets", exist_ok=True)
+          with open("assets/stats-card.svg", "w", encoding="utf-8") as f:
+              f.write(svg)
+          EOF
+
+      - name: Commit updated stats
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-card.svg
+          git diff --staged --quiet || (git commit -m "chore: update stats-card.svg" && git push)
