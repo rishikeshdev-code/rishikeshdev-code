@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero-banner.svg" width="100%" alt="Rishikesh Dubey — Full-Stack Developer" />
+  <img src="./assets/hero-banner.svg" width="100%" alt="Rishikesh Dubey — Frontend Developer" />
 </p>
 
 <p align="center">
@@ -20,8 +20,8 @@
 
 <table>
   <tr>
-    <td width="220" align="center">
-      <img src="./assets/avatar-viral.gif" width="200" alt="Rishikesh Dubey — Cyber HUD Portrait" />
+    <td width="300" align="center">
+      <img src="./assets/avatar-viral.gif" width="270" alt="Rishikesh Dubey — Monochrome Line-Art Portrait" />
     </td>
     <td>
       <p>
@@ -42,10 +42,20 @@
 
 ### 🚀 Featured Projects
 
-| Project | Description | Tech Stack | Live Demo |
-| :--- | :--- | :--- | :---: |
-| **[CampusFix](https://github.com/rishikeshdev-code/CampusFix)** | Campus complaint & real-time issue tracking platform with role-based auth (Student/Moderator), unique tracking IDs, and Resend email alerts. | `Node.js` · `Express 5` · `MongoDB` · `JWT` · `Resend` | [Visit Live ↗](https://campus-fix-flax.vercel.app/) |
-| **[FoodFusion](https://github.com/rishikeshdev-code/FoodFusion)** | Full-stack gourmet food ordering app with live cart & checkout simulation, OTP verification, and a protected Admin Database Portal. | `React 19` · `Vite` · `Node.js` · `MongoDB` | [Visit Live ↗](https://food-fusion-delta.vercel.app/) |
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/rishikeshdev-code/CampusFix">
+        <img src="./assets/project-campusfix.svg" width="100%" alt="CampusFix Project Card" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/rishikeshdev-code/FoodFusion">
+        <img src="./assets/project-foodfusion.svg" width="100%" alt="FoodFusion Project Card" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -65,6 +75,18 @@
 
 ---
 
+### 🐍 Contribution Activity
+
 <p align="center">
-  <sub>Designed &amp; automated with Python (<code>PyGithub</code> + custom SVG generator)</sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishikeshdev-code/rishikeshdev-code/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rishikeshdev-code/rishikeshdev-code/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/rishikeshdev-code/rishikeshdev-code/output/github-snake-dark.svg" width="100%" />
+  </picture>
+</p>
+
+---
+
+<p align="center">
+  <sub>Designed &amp; automated with Python (<code>PyGithub</code> · <code>Pillow</code> · <code>NumPy</code>)</sub>
 </p>
