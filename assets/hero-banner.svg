@@ -1,58 +1,75 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" fill="none">
   <defs>
-    <linearGradient id="bg-grad" x1="0" y1="0" x2="900" y2="240" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="55%" stop-color="#111827"/>
-      <stop offset="100%" stop-color="#0F172A"/>
-    </linearGradient>
+    <radialGradient id="space-bg" cx="35%" cy="45%" r="80%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#05070C"/>
+    </radialGradient>
     <linearGradient id="accent-grad" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#38BDF8"/>
       <stop offset="50%" stop-color="#818CF8"/>
       <stop offset="100%" stop-color="#34D399"/>
     </linearGradient>
-    <linearGradient id="scan-grad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    <linearGradient id="meteor-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.9"/>
     </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.8" opacity="0.6"/>
-    </pattern>
+    <clipPath id="banner-clip"><rect width="900" height="240" rx="16"/></clipPath>
   </defs>
   <style>
+    .bg-typo { font: 900 92px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #F8FAFC; opacity: 0.035; letter-spacing: 8px; }
     .title { font: 800 40px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #F8FAFC; letter-spacing: 0.5px; }
     .role { font: 600 18px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: url(#accent-grad); }
     .sub { font: 400 14px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #94A3B8; }
     .mono { font: 600 12px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #38BDF8; }
     .pulse { animation: pulse 2.4s ease-in-out infinite; }
-    .float1 { animation: floatY 4s ease-in-out infinite; }
-    .float2 { animation: floatY 5.2s ease-in-out infinite reverse; }
-    .scan { animation: scanY 4.5s linear infinite; }
+    .twinkle1 { animation: twinkle 3.2s ease-in-out infinite; }
+    .twinkle2 { animation: twinkle 4.6s ease-in-out infinite reverse; }
+    .drift { animation: driftX 16s ease-in-out infinite; }
+    .orbit { transform-origin: 480px 120px; animation: spin 28s linear infinite; }
+    .meteor1 { animation: shoot1 5.5s linear infinite; }
+    .meteor2 { animation: shoot2 7.5s linear infinite 2.2s; }
     @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
-    @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
-    @keyframes scanY { 0% { transform: translateY(0px); opacity: 0; } 15% { opacity: 0.7; } 85% { opacity: 0.7; } 100% { transform: translateY(236px); opacity: 0; } }
+    @keyframes twinkle { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.18; } }
+    @keyframes driftX { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(-22px); } }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes shoot1 { 0% { transform: translate(-120px, -60px); opacity: 0; } 10% { opacity: 0.9; } 30% { transform: translate(380px, 140px); opacity: 0; } 100% { opacity: 0; } }
+    @keyframes shoot2 { 0% { transform: translate(120px, -40px); opacity: 0; } 12% { opacity: 0.85; } 32% { transform: translate(560px, 160px); opacity: 0; } 100% { opacity: 0; } }
   </style>
 
-  <rect width="900" height="240" rx="16" fill="url(#bg-grad)"/>
-  <rect width="900" height="240" rx="16" fill="url(#grid)"/>
+  <g clip-path="url(#banner-clip)">
+    <rect width="900" height="240" rx="16" fill="url(#space-bg)"/>
+
+    <!-- Deep-space nebula & subtle orbital ring -->
+    <ellipse cx="260" cy="120" rx="220" ry="95" fill="#38BDF8" opacity="0.045"/>
+    <ellipse cx="520" cy="145" rx="240" ry="105" fill="#818CF8" opacity="0.05"/>
+    <circle cx="480" cy="120" r="155" stroke="#334155" stroke-width="0.7" stroke-dasharray="4 8" opacity="0.45" class="orbit"/>
+
+    <!-- Twinkling starfield -->
+    <circle cx="45" cy="22" r="1.3" fill="#E2E8F0" class="twinkle1"/><circle cx="110" cy="68" r="1.0" fill="#E2E8F0" class="twinkle1"/><circle cx="175" cy="28" r="1.6" fill="#E2E8F0" class="twinkle1"/><circle cx="240" cy="195" r="1.2" fill="#E2E8F0" class="twinkle1"/><circle cx="310" cy="44" r="1.4" fill="#E2E8F0" class="twinkle1"/><circle cx="380" cy="165" r="1.0" fill="#E2E8F0" class="twinkle1"/><circle cx="455" cy="26" r="1.5" fill="#E2E8F0" class="twinkle1"/><circle cx="520" cy="140" r="1.2" fill="#E2E8F0" class="twinkle1"/><circle cx="590" cy="32" r="1.7" fill="#E2E8F0" class="twinkle1"/><circle cx="680" cy="210" r="1.1" fill="#E2E8F0" class="twinkle1"/><circle cx="760" cy="24" r="1.4" fill="#E2E8F0" class="twinkle1"/><circle cx="845" cy="115" r="1.3" fill="#E2E8F0" class="twinkle1"/><circle cx="870" cy="205" r="1.5" fill="#E2E8F0" class="twinkle1"/><circle cx="92" cy="214" r="1.2" fill="#E2E8F0" class="twinkle1"/><circle cx="420" cy="212" r="1.4" fill="#E2E8F0" class="twinkle1"/><circle cx="78" cy="138" r="1.1" fill="#93C5FD" class="twinkle2"/><circle cx="145" cy="175" r="1.5" fill="#93C5FD" class="twinkle2"/><circle cx="215" cy="92" r="1.0" fill="#93C5FD" class="twinkle2"/><circle cx="285" cy="148" r="1.3" fill="#93C5FD" class="twinkle2"/><circle cx="350" cy="82" r="1.6" fill="#93C5FD" class="twinkle2"/><circle cx="430" cy="110" r="1.1" fill="#93C5FD" class="twinkle2"/><circle cx="495" cy="192" r="1.4" fill="#93C5FD" class="twinkle2"/><circle cx="555" cy="76" r="1.2" fill="#93C5FD" class="twinkle2"/><circle cx="630" cy="18" r="1.3" fill="#93C5FD" class="twinkle2"/><circle cx="710" cy="155" r="1.0" fill="#93C5FD" class="twinkle2"/><circle cx="795" cy="86" r="1.5" fill="#93C5FD" class="twinkle2"/><circle cx="860" cy="48" r="1.1" fill="#93C5FD" class="twinkle2"/><circle cx="32" cy="182" r="1.3" fill="#93C5FD" class="twinkle2"/><circle cx="325" cy="224" r="1.1" fill="#93C5FD" class="twinkle2"/><circle cx="505" cy="58" r="1.5" fill="#93C5FD" class="twinkle2"/>
+
+    <!-- Shooting stars behind typography -->
+    <g class="meteor1">
+      <line x1="0" y1="0" x2="72" y2="28" stroke="url(#meteor-grad)" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="72" cy="28" r="1.8" fill="#FFFFFF"/>
+    </g>
+    <g class="meteor2">
+      <line x1="0" y1="0" x2="64" y2="24" stroke="url(#meteor-grad)" stroke-width="1.4" stroke-linecap="round"/>
+      <circle cx="64" cy="24" r="1.6" fill="#38BDF8"/>
+    </g>
+
+    <!-- Drifting background space typography behind main text -->
+    <text x="34" y="152" class="bg-typo drift">RISHIKESH</text>
+  </g>
+
   <rect x="0.5" y="0.5" width="899" height="239" rx="15.5" stroke="url(#accent-grad)" stroke-opacity="0.45"/>
 
-  <!-- Animated scanline -->
-  <rect x="0" y="0" width="900" height="2" fill="url(#scan-grad)" class="scan"/>
-
-  <!-- Glow accents & floating nodes -->
-  <circle cx="810" cy="48" r="70" fill="#38BDF8" opacity="0.09"/>
-  <circle cx="750" cy="190" r="90" fill="#818CF8" opacity="0.08"/>
-  <circle cx="560" cy="52" r="3" fill="#38BDF8" opacity="0.7" class="float1"/>
-  <circle cx="585" cy="186" r="2.5" fill="#34D399" opacity="0.7" class="float2"/>
-  <circle cx="535" cy="130" r="2" fill="#818CF8" opacity="0.6" class="float1"/>
-
   <!-- Status pill -->
-  <rect x="44" y="34" width="228" height="28" rx="14" fill="#0F172A" stroke="#1E293B"/>
+  <rect x="44" y="34" width="228" height="28" rx="14" fill="#0B1220" stroke="#1E293B"/>
   <circle cx="62" cy="48" r="4.5" fill="#34D399" class="pulse"/>
   <text x="76" y="52" class="mono">@rishikeshdev-code • ONLINE</text>
 
-  <!-- Main text -->
+  <!-- Main foreground typography -->
   <text x="44" y="114" class="title">Rishikesh Dubey</text>
   <text x="44" y="148" class="role">Frontend Developer  •  HTML · CSS · JS · React</text>
   <text x="44" y="180" class="sub">Undergraduate Builder • Git &amp; GitHub • Basic Backend &amp; Data Tools</text>
@@ -61,7 +78,7 @@
   <rect x="44" y="204" width="260" height="4" rx="2" fill="url(#accent-grad)"/>
 
   <!-- Right-side terminal card -->
-  <rect x="615" y="42" width="245" height="156" rx="12" fill="#0B1220" stroke="#1E293B"/>
+  <rect x="615" y="42" width="245" height="156" rx="12" fill="#0B1220" fill-opacity="0.92" stroke="#1E293B"/>
   <circle cx="635" cy="60" r="4.5" fill="#EF4444"/>
   <circle cx="651" cy="60" r="4.5" fill="#F59E0B"/>
   <circle cx="667" cy="60" r="4.5" fill="#10B981"/>
