@@ -42,11 +42,22 @@
     .orbit { transform-origin: 480px 130px; animation: spin 28s linear infinite; }
     .meteor1 { animation: shoot1 5.5s linear infinite; }
     .meteor2 { animation: shoot2 7.5s linear infinite 2.2s; }
+    .reveal1 { animation: slideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .reveal2 { animation: slideUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.12s both; }
+    .reveal3 { animation: slideUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.24s both; }
+    .bar-glow { animation: barPulse 3.6s ease-in-out infinite; transform-origin: 44px center; }
+    .t1 { animation: fadeInLine 6s ease-in-out infinite; }
+    .t2 { animation: fadeInLine 6s ease-in-out 0.4s infinite; }
+    .t3 { animation: fadeInLine 6s ease-in-out 0.8s infinite; }
+    .t4 { animation: fadeInLine 6s ease-in-out 1.2s infinite; }
     @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
     @keyframes blink { 0%, 50% { opacity: 1; } 51%, 100% { opacity: 0; } }
     @keyframes twinkle { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.18; } }
     @keyframes driftX { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(-26px); } }
     @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes slideUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes barPulse { 0%, 100% { opacity: 0.95; transform: scaleX(1); } 50% { opacity: 0.65; transform: scaleX(0.92); } }
+    @keyframes fadeInLine { 0%, 8% { opacity: 0.25; } 20%, 88% { opacity: 1; } 100% { opacity: 0.25; } }
     @keyframes shoot1 { 0% { transform: translate(-120px, -60px); opacity: 0; } 10% { opacity: 0.9; } 30% { transform: translate(380px, 140px); opacity: 0; } 100% { opacity: 0; } }
     @keyframes shoot2 { 0% { transform: translate(120px, -40px); opacity: 0; } 12% { opacity: 0.85; } 32% { transform: translate(560px, 160px); opacity: 0; } 100% { opacity: 0; } }
   </style>
@@ -92,24 +103,24 @@
   <!-- Left typographic accent rule -->
   <rect x="44" y="78" width="3.5" height="96" rx="2" fill="url(#accent-grad)"/>
 
-  <!-- Main foreground typography -->
-  <text x="60" y="114" class="title">Rishikesh Dubey</text>
-  <text x="60" y="146" class="role">Frontend Developer  •  HTML · CSS · JS · React</text>
-  <text x="60" y="174" class="sub">Undergraduate Builder • Git &amp; GitHub • Basic Backend &amp; Data Tools <tspan fill="#38BDF8" class="cursor">|</tspan></text>
+  <!-- Main foreground typography with staggered kinetic reveal -->
+  <text x="60" y="114" class="title reveal1">Rishikesh Dubey</text>
+  <text x="60" y="146" class="role reveal2">Frontend Developer  •  HTML · CSS · JS · React</text>
+  <text x="60" y="174" class="sub reveal3">Undergraduate Builder • Git &amp; GitHub • Basic Backend &amp; Data Tools <tspan fill="#38BDF8" class="cursor">|</tspan></text>
 
   <!-- Bottom HUD coordinates & accent bar -->
-  <rect x="44" y="206" width="280" height="3" rx="1.5" fill="url(#accent-grad)"/>
+  <rect x="44" y="206" width="280" height="3" rx="1.5" fill="url(#accent-grad)" class="bar-glow"/>
   <text x="44" y="232" class="hud">SECTOR: IN-28.6N-77.2E  //  STACK: REACT · JS · CSS · GIT</text>
 
-  <!-- Right-side terminal card -->
+  <!-- Right-side terminal card with sequential line reveal -->
   <rect x="615" y="42" width="245" height="164" rx="12" fill="#0B1220" fill-opacity="0.92" stroke="#1E293B"/>
   <circle cx="635" cy="60" r="4.5" fill="#EF4444"/>
   <circle cx="651" cy="60" r="4.5" fill="#F59E0B"/>
   <circle cx="667" cy="60" r="4.5" fill="#10B981"/>
-  <text x="633" y="92" class="mono" fill="#94A3B8">$ whoami</text>
-  <text x="633" y="112" class="mono" fill="#E2E8F0">&gt; frontend-dev-builder</text>
-  <text x="633" y="140" class="mono" fill="#94A3B8">$ stack --core</text>
-  <text x="633" y="160" class="mono" fill="#34D399">&gt; HTML · CSS · JS · React</text>
-  <text x="633" y="180" class="mono" fill="#818CF8">&gt; Git · GitHub · Basic Node</text>
+  <text x="633" y="92" class="mono t1" fill="#94A3B8">$ whoami</text>
+  <text x="633" y="112" class="mono t2" fill="#E2E8F0">&gt; frontend-dev-builder</text>
+  <text x="633" y="140" class="mono t3" fill="#94A3B8">$ stack --core</text>
+  <text x="633" y="160" class="mono t4" fill="#34D399">&gt; HTML · CSS · JS · React</text>
+  <text x="633" y="180" class="mono t4" fill="#818CF8">&gt; Git · GitHub · Basic Node <tspan fill="#38BDF8" class="cursor">_</tspan></text>
   <text x="860" y="232" text-anchor="end" class="hud">SYS.STATUS: OPTIMAL</text>
 </svg>
