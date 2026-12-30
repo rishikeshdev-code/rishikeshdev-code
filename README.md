@@ -16,11 +16,11 @@
 </p>
 
 <p align="center">
-  <a href="#-about-me">About</a> &nbsp;·&nbsp;
-  <a href="#-featured-projects">Projects</a> &nbsp;·&nbsp;
-  <a href="#-tech-stack">Tech Stack</a> &nbsp;·&nbsp;
-  <a href="#-github-snapshot">Stats</a> &nbsp;·&nbsp;
-  <a href="#-contribution-activity">Activity</a>
+  <a href="#-about-me"><img src="./assets/nav-about.svg?v=10" alt="About" /></a>&nbsp;
+  <a href="#-featured-projects"><img src="./assets/nav-projects.svg?v=10" alt="Projects" /></a>&nbsp;
+  <a href="#-tech-stack"><img src="./assets/nav-stack.svg?v=10" alt="Tech Stack" /></a>&nbsp;
+  <a href="#-github-snapshot"><img src="./assets/nav-stats.svg?v=10" alt="Stats" /></a>&nbsp;
+  <a href="#-contribution-activity"><img src="./assets/nav-activity.svg?v=10" alt="Activity" /></a>
 </p>
 
 ---
@@ -84,7 +84,7 @@
 ### 🐍 Contribution Activity
 
 <p align="center">
-  <img src="./assets/snake-cyber.svg?v=9" width="100%" alt="Cyber Contribution Serpent" />
+  <img src="./assets/snake-cyber.svg?v=10" width="100%" alt="Cyber Contribution Serpent" />
 </p>
 
 ---
