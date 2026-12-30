@@ -27,48 +27,38 @@
 
 ### 👋 About Me
 
-<table>
-  <tr>
-    <td width="38%" align="center">
-      <img src="./assets/avatar-viral.gif?v=8" width="320" alt="Rishikesh Dubey — Cyber Line-Art Portrait" />
-    </td>
-    <td width="62%" align="center">
-      <a href="mailto:Rishikeshdubey353@gmail.com">
-        <img src="./assets/about-card.svg?v=8" width="100%" alt="About Rishikesh Dubey — Animated Typography" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/avatar-viral.gif?v=11" width="320" alt="Rishikesh Dubey — Cyber Line-Art Portrait" />
+  &nbsp;
+  <a href="mailto:Rishikeshdubey353@gmail.com">
+    <img src="./assets/about-card.svg?v=11" width="530" alt="About Rishikesh Dubey — Animated Typography" />
+  </a>
+</p>
 
 <p align="center">
-  <img src="./assets/highlights-card.svg?v=8" width="100%" alt="Engineering Highlights" />
+  <img src="./assets/highlights-card.svg?v=11" width="100%" alt="Engineering Highlights" />
 </p>
 
 ---
 
 ### 🚀 Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/rishikeshdev-code/CampusFix">
-        <img src="./assets/project-campusfix.svg?v=2" width="100%" alt="CampusFix Project Card" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/rishikeshdev-code/FoodFusion">
-        <img src="./assets/project-foodfusion.svg?v=2" width="100%" alt="FoodFusion Project Card" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/rishikeshdev-code/CampusFix">
+    <img src="./assets/project-campusfix.svg?v=11" width="430" alt="CampusFix Project Card" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/rishikeshdev-code/FoodFusion">
+    <img src="./assets/project-foodfusion.svg?v=11" width="430" alt="FoodFusion Project Card" />
+  </a>
+</p>
 
 ---
 
 ### 🧰 Tech Stack
 
 <p align="center">
-  <img src="./assets/tech-stack.svg" width="100%" alt="Tech Stack & Engineering Toolkit" />
+  <img src="./assets/tech-stack.svg?v=11" width="100%" alt="Tech Stack & Engineering Toolkit" />
 </p>
 
 ---
@@ -76,7 +66,7 @@
 ### 📊 GitHub Snapshot
 
 <p align="center">
-  <img src="./assets/stats-card.svg" width="100%" alt="GitHub Stats Snapshot" />
+  <img src="./assets/stats-card.svg?v=11" width="100%" alt="GitHub Stats Snapshot" />
 </p>
 
 ---
@@ -84,7 +74,7 @@
 ### 🐍 Contribution Activity
 
 <p align="center">
-  <img src="./assets/snake-cyber.svg?v=10" width="100%" alt="Cyber Contribution Serpent" />
+  <img src="./assets/snake-cyber.svg?v=11" width="100%" alt="Cyber Contribution Serpent" />
 </p>
 
 ---
