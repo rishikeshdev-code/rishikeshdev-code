@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero-banner.svg?v=4" width="100%" alt="Rishikesh Dubey — Frontend Developer" />
+  <img src="./assets/hero-banner.svg?v=5" width="100%" alt="Rishikesh Dubey — Frontend Developer" />
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@
 <table>
   <tr>
     <td width="300" align="center">
-      <img src="./assets/avatar-viral.gif?v=3" width="270" alt="Rishikesh Dubey — Monochrome Line-Art Portrait" />
+      <img src="./assets/avatar-viral.gif?v=5" width="270" alt="Rishikesh Dubey — Monochrome Line-Art Portrait" />
     </td>
     <td>
       <p>
