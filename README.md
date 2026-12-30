@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero-banner.svg?v=3" width="100%" alt="Rishikesh Dubey — Frontend Developer" />
+  <img src="./assets/hero-banner.svg?v=4" width="100%" alt="Rishikesh Dubey — Frontend Developer" />
 </p>
 
 <p align="center">
@@ -12,6 +12,15 @@
   <a href="https://food-fusion-delta.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Live_App-FoodFusion-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="FoodFusion" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=rishikeshdev-code&label=PROFILE%20VIEWS&color=0EA5E9&style=for-the-badge" alt="Profile Views" />
+</p>
+
+<p align="center">
+  <a href="#-about-me">About</a> &nbsp;·&nbsp;
+  <a href="#-featured-projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#-tech-stack">Tech Stack</a> &nbsp;·&nbsp;
+  <a href="#-github-snapshot">Stats</a> &nbsp;·&nbsp;
+  <a href="#-contribution-activity">Activity</a>
 </p>
 
 ---
@@ -34,6 +43,12 @@
         <li>🤝 <strong>Open to:</strong> Frontend internships, freelance web projects, and open-source collaboration.</li>
         <li>📫 <strong>Reach me:</strong> <a href="mailto:Rishikeshdubey353@gmail.com">Rishikeshdubey353@gmail.com</a></li>
       </ul>
+      <p>
+        <strong>Next Up:</strong>
+        <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Next.js-0F172A?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
+      </p>
     </td>
   </tr>
 </table>
