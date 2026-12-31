@@ -28,7 +28,7 @@
 ### 👋 About Me
 
 <p align="center">
-  <img src="./assets/avatar-viral.gif?v=13" width="300" alt="Rishikesh Dubey — Cyber Studio Portrait" />
+  <img src="./assets/avatar-viral.gif?v=14" width="300" alt="Rishikesh Dubey — Cyber Ink Portrait" />
   &nbsp;
   <a href="mailto:Rishikeshdubey353@gmail.com">
     <img src="./assets/about-card.svg?v=13" width="540" alt="About Rishikesh Dubey — Animated Typography" />
@@ -42,7 +42,7 @@
 <p align="center">
   <img src="./assets/dev-manifesto.svg?v=13" width="430" alt="Dev Manifesto" />
   &nbsp;
-  <img src="./assets/anime-aura.svg?v=13" width="430" alt="Dragon Ball Super Saiyan Coding Mode" />
+  <img src="./assets/goku-ui.gif?v=14" width="240" alt="Ultra Instinct Goku — Coding Mode" />
 </p>
 
 ---
