@@ -31,7 +31,7 @@
 
   <!-- Arcade HUD Header -->
   <circle cx="38" cy="30" r="4" fill="#34D399"/>
-  <text x="50" y="34" class="hdr">// CYBER CONTRIBUTION SERPENT</text>
+  <text x="50" y="34" class="hdr">CYBER CONTRIBUTION SERPENT</text>
   <text x="866" y="34" text-anchor="end" class="stat">ACTIVE DAYS: <tspan class="val">17</tspan>  ·  BEST STREAK: <tspan class="val">6d</tspan>  ·  @rishikeshdev-code</text>
 
   <!-- 52x7 Contribution Grid -->
