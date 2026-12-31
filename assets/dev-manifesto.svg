@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="230" viewBox="0 0 430 230" fill="none">
+  <defs>
+    <linearGradient id="dm-border" x1="0" y1="0" x2="430" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .hdr { font: 700 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #38BDF8; letter-spacing: 1.8px; }
+    .q { font: 700 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #F8FAFC; }
+    .row { font: 500 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #CBD5E1; }
+    .tag { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #64748B; }
+    .pulse { animation: p 2.2s ease-in-out infinite; }
+    @keyframes p { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+  </style>
+  <rect width="430" height="230" rx="16" fill="#0D1117"/>
+  <rect x="0.5" y="0.5" width="429" height="229" rx="15.5" stroke="url(#dm-border)"/>
+  <text x="24" y="30" class="hdr">// DEV MANIFESTO</text>
+  <text x="24" y="64" class="q">"Clean UI. Fast ships. Zero fluff."</text>
+
+  <circle cx="30" cy="100" r="4" fill="#38BDF8" class="pulse"/>
+  <text x="44" y="105" class="row">Mobile-first responsive React &amp; CSS</text>
+
+  <circle cx="30" cy="134" r="4" fill="#34D399" class="pulse"/>
+  <text x="44" y="139" class="row">Automated GitHub Actions &amp; CI checks</text>
+
+  <circle cx="30" cy="168" r="4" fill="#818CF8" class="pulse"/>
+  <text x="44" y="173" class="row">Real-world problem solving (CampusFix)</text>
+
+  <text x="24" y="208" class="tag">STATUS: BUILDING &amp; SHIPPING DAILY</text>
+</svg>
