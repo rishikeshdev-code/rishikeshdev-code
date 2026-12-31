@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="./assets/hero-banner.svg?v=5" width="100%" alt="Rishikesh Dubey — Frontend Developer" />
+  <a href="https://rishikeshdev-code.github.io/" target="_blank">
+    <img src="./assets/hero-banner-3d.gif?v=1" width="100%" alt="Rishikesh Dubey — Frontend Developer" />
+  </a>
 </p>
 
 <p align="center">
