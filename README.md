@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero-banner-3d.gif?v=1" width="100%" alt="Rishikesh Dubey — Frontend Developer" />
+  <img src="./assets/hero-banner-3d.gif?v=2" width="100%" alt="Rishikesh Dubey — Frontend Developer" />
 </p>
 
 <p align="center">
