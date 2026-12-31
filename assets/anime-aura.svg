@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="230" viewBox="0 0 430 230" fill="none">
+  <defs>
+    <radialGradient id="ki-glow" cx="50%" cy="62%" r="48%">
+      <stop offset="0%" stop-color="#FACC15" stop-opacity="0.45"/>
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ssj-hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="55%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <radialGradient id="dball" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="55%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </radialGradient>
+    <clipPath id="ki-clip"><rect width="430" height="230" rx="16"/></clipPath>
+  </defs>
+  <style>
+    .hdr { font: 700 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #FACC15; letter-spacing: 1.8px; }
+    .sub { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #94A3B8; }
+    .aura1 { transform-origin: 215px 190px; animation: flame1 1.4s ease-in-out infinite; }
+    .aura2 { transform-origin: 215px 190px; animation: flame2 1.8s ease-in-out infinite; }
+    .float-char { animation: floatChar 2.6s ease-in-out infinite; }
+    .orbit-db { transform-origin: 215px 128px; animation: orbitDB 7s linear infinite; }
+    .spark { animation: riseSpark 2.2s linear infinite; }
+    .spark2 { animation: riseSpark 2.7s linear infinite 0.9s; }
+    @keyframes flame1 { 0%, 100% { transform: scale(1, 1); opacity: 0.72; } 50% { transform: scale(1.06, 1.12); opacity: 0.95; } }
+    @keyframes flame2 { 0%, 100% { transform: scale(1.03, 0.96); opacity: 0.5; } 50% { transform: scale(0.96, 1.1); opacity: 0.85; } }
+    @keyframes floatChar { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+    @keyframes orbitDB { from { transform: rotate(0deg) translateX(88px) rotate(0deg); } to { transform: rotate(360deg) translateX(88px) rotate(-360deg); } }
+    @keyframes riseSpark { 0% { transform: translateY(0px); opacity: 0; } 25% { opacity: 1; } 100% { transform: translateY(-110px); opacity: 0; } }
+  </style>
+
+  <g clip-path="url(#ki-clip)">
+    <rect width="430" height="230" rx="16" fill="#0D1117"/>
+    <circle cx="215" cy="140" r="125" fill="url(#ki-glow)"/>
+
+    <!-- Rising Ki Aura Flames -->
+    <path d="M215 44 C236 74, 266 96, 254 148 C272 126, 276 164, 252 192 L178 192 C154 164, 158 126, 176 148 C164 96, 194 74, 215 44 Z" fill="#FACC15" opacity="0.22" class="aura1"/>
+    <path d="M215 62 C232 88, 250 112, 240 156 L190 156 C180 112, 198 88, 215 62 Z" fill="#38BDF8" opacity="0.26" class="aura2"/>
+
+    <!-- Stylized Super Saiyan Silhouette & Spiky Golden Hair -->
+    <g class="float-char">
+      <!-- Gi / Shoulders -->
+      <path d="M180 192 L188 148 L215 142 L242 148 L250 192 Z" fill="#EA580C"/>
+      <path d="M196 146 L215 168 L234 146 L226 142 L215 156 L204 142 Z" fill="#1D4ED8"/>
+      <!-- Face / Neck -->
+      <rect x="208" y="128" width="14" height="16" rx="4" fill="#FDBA74"/>
+      <path d="M199 108 C199 124, 206 134, 215 134 C224 134, 231 124, 231 108 Z" fill="#FED7AA"/>
+      <!-- Sharp Super Saiyan Eyes -->
+      <polygon points="203,115 212,117 205,120" fill="#0F172A"/>
+      <polygon points="227,115 218,117 225,120" fill="#0F172A"/>
+      <circle cx="207" cy="117.5" r="1.3" fill="#34D399"/>
+      <circle cx="223" cy="117.5" r="1.3" fill="#34D399"/>
+      <!-- Iconic Spiky Super Saiyan Hair -->
+      <path d="M195 112 L180 94 L196 96 L186 72 L205 84 L214 54 L224 84 L244 70 L234 95 L250 94 L234 112 L226 102 L215 110 L204 102 Z" fill="url(#ssj-hair)" stroke="#FDE047" stroke-width="1"/>
+    </g>
+
+    <!-- Orbiting 4-Star Dragon Ball -->
+    <g class="orbit-db">
+      <circle cx="215" cy="128" r="12" fill="url(#dball)" stroke="#FEF08A" stroke-width="1"/>
+      <circle cx="211" cy="124" r="1.6" fill="#DC2626"/>
+      <circle cx="219" cy="124" r="1.6" fill="#DC2626"/>
+      <circle cx="211" cy="132" r="1.6" fill="#DC2626"/>
+      <circle cx="219" cy="132" r="1.6" fill="#DC2626"/>
+    </g>
+
+    <!-- Rising Ki Particles -->
+    <circle cx="165" cy="188" r="2.2" fill="#FEF08A" class="spark"/>
+    <circle cx="262" cy="182" r="2.0" fill="#38BDF8" class="spark2"/>
+    <circle cx="192" cy="195" r="1.8" fill="#FACC15" class="spark2"/>
+    <circle cx="242" cy="194" r="2.2" fill="#FDE047" class="spark"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="429" height="229" rx="15.5" stroke="#F59E0B" stroke-opacity="0.45"/>
+  <text x="20" y="28" class="hdr">// SAIYAN CODING MODE</text>
+  <text x="410" y="28" text-anchor="end" class="sub">KI: 9000+</text>
+  <text x="215" y="214" text-anchor="middle" class="sub">POWERED BY REACT · JS · PYTHON</text>
+</svg>
