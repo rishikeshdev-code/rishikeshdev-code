@@ -3,6 +3,9 @@
 </p>
 
 <p align="center">
+  <a href="https://rishikeshdev-code.github.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Interactive_3D_Portfolio-Live_WebGL-38BDF8?style=for-the-badge&logo=threedotjs&logoColor=white" alt="3D Portfolio" />
+  </a>
   <a href="mailto:Rishikeshdubey353@gmail.com">
     <img src="https://img.shields.io/badge/Email-Rishikeshdubey353%40gmail.com-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -28,7 +31,7 @@
 ### 👋 About Me
 
 <p align="center">
-  <img src="./assets/avatar-viral.gif?v=14" width="300" alt="Rishikesh Dubey — Cyber Ink Portrait" />
+  <img src="./assets/avatar-viral.gif?v=15" width="300" alt="Rishikesh Dubey — Cyber Ink Portrait" />
   &nbsp;
   <a href="mailto:Rishikeshdubey353@gmail.com">
     <img src="./assets/about-card.svg?v=13" width="540" alt="About Rishikesh Dubey — Animated Typography" />
@@ -42,7 +45,7 @@
 <p align="center">
   <img src="./assets/dev-manifesto.svg?v=13" width="430" alt="Dev Manifesto" />
   &nbsp;
-  <img src="./assets/goku-ui.gif?v=14" width="240" alt="Ultra Instinct Goku — Coding Mode" />
+  <img src="./assets/goku-ui.gif?v=15" width="240" alt="Ultra Instinct Goku — Coding Mode" />
 </p>
 
 ---
