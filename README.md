@@ -1,13 +1,8 @@
 <p align="center">
-  <a href="https://rishikeshdev-code.github.io/" target="_blank">
-    <img src="./assets/hero-banner-3d.gif?v=1" width="100%" alt="Rishikesh Dubey — Frontend Developer" />
-  </a>
+  <img src="./assets/hero-banner-3d.gif?v=1" width="100%" alt="Rishikesh Dubey — Frontend Developer" />
 </p>
 
 <p align="center">
-  <a href="https://rishikeshdev-code.github.io/" target="_blank">
-    <img src="https://img.shields.io/badge/Interactive_3D_Portfolio-Live_WebGL-38BDF8?style=for-the-badge&logo=threedotjs&logoColor=white" alt="3D Portfolio" />
-  </a>
   <a href="mailto:Rishikeshdubey353@gmail.com">
     <img src="https://img.shields.io/badge/Email-Rishikeshdubey353%40gmail.com-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -33,10 +28,12 @@
 ### 👋 About Me
 
 <p align="center">
-  <img src="./assets/avatar-viral.gif?v=15" width="300" alt="Rishikesh Dubey — Cyber Ink Portrait" />
-  &nbsp;
+  <img src="./assets/Rishikesh_Dubey_Animated.gif?v=1" width="100%" alt="Rishikesh Dubey — Animated Mosaic Portrait" />
+</p>
+
+<p align="center">
   <a href="mailto:Rishikeshdubey353@gmail.com">
-    <img src="./assets/about-card.svg?v=13" width="540" alt="About Rishikesh Dubey — Animated Typography" />
+    <img src="./assets/about-card.svg?v=13" width="100%" alt="About Rishikesh Dubey — Animated Typography" />
   </a>
 </p>
 
@@ -90,6 +87,10 @@
 
 ---
 
+### 🏆 GitHub Achievements
+
 <p align="center">
-  <sub>Designed &amp; automated with Python (<code>PyGithub</code> · <code>Pillow</code> · <code>NumPy</code>)</sub>
+  <img src="https://img.shields.io/badge/Quickdraw-Earned-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Quickdraw" />
+  <img src="https://img.shields.io/badge/Pull_Shark-Active-38BDF8?style=for-the-badge&logo=github&logoColor=white" alt="Pull Shark" />
+  <img src="https://img.shields.io/badge/YOLO-Merged-10B981?style=for-the-badge&logo=github&logoColor=white" alt="YOLO" />
 </p>
