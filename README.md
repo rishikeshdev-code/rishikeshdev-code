@@ -68,9 +68,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/dev-manifesto.svg?v=13" width="430" alt="Dev Manifesto" />
-  &nbsp;
-  <img src="./assets/goku-ui.gif?v=15" width="240" alt="Ultra Instinct Goku — Coding Mode" />
+  <img src="./assets/dev-manifesto.svg?v=14" width="100%" alt="Engineering Philosophy — Rotating Coding Quotes" />
 </p>
 
 ---
