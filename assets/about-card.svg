@@ -54,7 +54,7 @@
   <rect x="0.5" y="0.5" width="639" height="419" rx="15.5" stroke="url(#about-border)"/>
 
   <!-- Header -->
-  <text x="28" y="38" class="hdr">// ABOUT ME</text>
+  <text x="28" y="38" class="hdr">ABOUT ME</text>
   <text x="612" y="38" text-anchor="end" class="tag">INDIA • FRONTEND</text>
   <rect x="28" y="50" width="145" height="3" rx="1.5" fill="url(#about-accent)" class="wipe"/>
 
