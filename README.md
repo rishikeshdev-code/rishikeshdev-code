@@ -28,15 +28,21 @@
 ### 👋 About Me
 
 <p align="center">
-  <img src="./assets/avatar-viral.gif?v=12" width="320" alt="Rishikesh Dubey — Cyber Line-Art Portrait" />
+  <img src="./assets/avatar-viral.gif?v=13" width="300" alt="Rishikesh Dubey — Cyber Studio Portrait" />
   &nbsp;
   <a href="mailto:Rishikeshdubey353@gmail.com">
-    <img src="./assets/about-card.svg?v=11" width="530" alt="About Rishikesh Dubey — Animated Typography" />
+    <img src="./assets/about-card.svg?v=13" width="540" alt="About Rishikesh Dubey — Animated Typography" />
   </a>
 </p>
 
 <p align="center">
-  <img src="./assets/highlights-card.svg?v=11" width="100%" alt="Engineering Highlights" />
+  <img src="./assets/highlights-card.svg?v=13" width="100%" alt="Engineering Highlights" />
+</p>
+
+<p align="center">
+  <img src="./assets/dev-manifesto.svg?v=13" width="430" alt="Dev Manifesto" />
+  &nbsp;
+  <img src="./assets/anime-aura.svg?v=13" width="430" alt="Dragon Ball Super Saiyan Coding Mode" />
 </p>
 
 ---
