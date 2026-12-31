@@ -37,16 +37,6 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="./assets/highlights-card.svg?v=13" width="100%" alt="Engineering Highlights" />
-</p>
-
-<p align="center">
-  <img src="./assets/dev-manifesto.svg?v=13" width="430" alt="Dev Manifesto" />
-  &nbsp;
-  <img src="./assets/goku-ui.gif?v=15" width="240" alt="Ultra Instinct Goku — Coding Mode" />
-</p>
-
 ---
 
 ### 🚀 Featured Projects
@@ -71,18 +61,24 @@
 
 ---
 
-### 📊 GitHub Snapshot
+### ⚡ Highlights & Engineering Focus
 
 <p align="center">
-  <img src="./assets/stats-card.svg?v=11" width="100%" alt="GitHub Stats Snapshot" />
+  <img src="./assets/highlights-card.svg?v=13" width="100%" alt="Engineering Highlights" />
+</p>
+
+<p align="center">
+  <img src="./assets/dev-manifesto.svg?v=13" width="430" alt="Dev Manifesto" />
+  &nbsp;
+  <img src="./assets/goku-ui.gif?v=15" width="240" alt="Ultra Instinct Goku — Coding Mode" />
 </p>
 
 ---
 
-### 🐍 Contribution Activity
+### 📊 GitHub Snapshot
 
 <p align="center">
-  <img src="./assets/snake-cyber.svg?v=11" width="100%" alt="Cyber Contribution Serpent" />
+  <img src="./assets/stats-card.svg?v=11" width="100%" alt="GitHub Stats Snapshot" />
 </p>
 
 ---
@@ -95,3 +91,10 @@
   <img src="https://img.shields.io/badge/YOLO-Merged-10B981?style=for-the-badge&logo=github&logoColor=white" alt="YOLO" />
 </p>
 
+---
+
+### 🐍 Contribution Activity
+
+<p align="center">
+  <img src="./assets/snake-cyber.svg?v=11" width="100%" alt="Cyber Contribution Serpent" />
+</p>
