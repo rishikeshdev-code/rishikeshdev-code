@@ -1,6 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="264" viewBox="0 0 900 264" fill="none">
   <rect width="900" height="264" rx="16" fill="#0D1117" stroke="#1E293B"/>
   <text x="28" y="38" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">Tech Stack &amp; Engineering Toolkit</text>
-  <text x="872" y="38" text-anchor="end" font-family="Consolas, monospace" font-size="13" fill="#64748B">Frontend · Basic Backend &amp; Data · Cloud</text>
-  <rect x="28" y="58" width="268" height="172" rx="12" fill="#0B1220" stroke="#1E293B"/><text x="46" y="86" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#38BDF8" letter-spacing="0.8">FRONTEND &amp; CORE</text><circle cx="50" cy="111" r="3.5" fill="#38BDF8"/><text x="62" y="116" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#E2E8F0">HTML5</text><circle cx="50" cy="136" r="3.5" fill="#38BDF8"/><text x="62" y="141" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#E2E8F0">CSS3</text><circle cx="50" cy="161" r="3.5" fill="#38BDF8"/><text x="62" y="166" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#E2E8F0">JavaScript (ES6+)</text><circle cx="50" cy="186" r="3.5" fill="#38BDF8"/><text x="62" y="191" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#E2E8F0">React</text><circle cx="50" cy="211" r="3.5" fill="#38BDF8"/><text x="62" y="216" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#E2E8F0">Git &amp; GitHub</text><rect x="316" y="58" width="268" height="172" rx="12" fill="#0B1220" stroke="#1E293B"/><text x="334" y="86" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#34D399" letter-spacing="0.8">BACKEND &amp; DATA (BASIC)</text><circle cx="338" cy="111" r="3.5" fill="#34D399"/><text x="350" y="116" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#E2E8F0">Node.js (Basic)</text><circle cx="338" cy="136" r="3.5" fill="#34D399"/><text x="350" y="141" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#E2E8F0">Express (Basic)</text><circle cx="338" cy="161" r="3.5" fill="#34D399"/><text x="350" y="166" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#E2E8F0">MongoDB (Basic)</text><circle cx="338" cy="186" r="3.5" fill="#34D399"/><text x="350" y="191" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#E2E8F0">Python (Basic)</text><circle cx="338" cy="211" r="3.5" fill="#34D399"/><text x="350" y="216" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#E2E8F0">Data Tools (Basic)</text><rect x="604" y="58" width="268" height="172" rx="12" fill="#0B1220" stroke="#1E293B"/><text x="622" y="86" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#818CF8" letter-spacing="0.8">CLOUD &amp; WORKFLOW</text><circle cx="626" cy="111" r="3.5" fill="#818CF8"/><text x="638" y="116" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#E2E8F0">Git &amp; GitHub</text><circle cx="626" cy="136" r="3.5" fill="#818CF8"/><text x="638" y="141" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#E2E8F0">GitHub Actions</text><circle cx="626" cy="161" r="3.5" fill="#818CF8"/><text x="638" y="166" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#E2E8F0">Vercel</text><circle cx="626" cy="186" r="3.5" fill="#818CF8"/><text x="638" y="191" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#E2E8F0">Render</text><circle cx="626" cy="211" r="3.5" fill="#818CF8"/><text x="638" y="216" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#E2E8F0">Netlify</text>
+  <text x="872" y="38" text-anchor="end" font-family="Consolas, monospace" font-size="13" fill="#64748B">Frontend · Design · Project Tools</text>
+  <rect x="28" y="58" width="268" height="172" rx="12" fill="#0B1220" stroke="#1E293B"/>
+  <text x="46" y="86" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#38BDF8" letter-spacing="0.8">FRONTEND</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#E2E8F0">
+    <circle cx="50" cy="111" r="3.5" fill="#38BDF8"/><text x="62" y="116">HTML</text>
+    <circle cx="50" cy="136" r="3.5" fill="#38BDF8"/><text x="62" y="141">CSS</text>
+    <circle cx="50" cy="161" r="3.5" fill="#38BDF8"/><text x="62" y="166">JavaScript</text>
+    <circle cx="50" cy="186" r="3.5" fill="#38BDF8"/><text x="62" y="191">React</text>
+    <circle cx="50" cy="211" r="3.5" fill="#38BDF8"/><text x="62" y="216">TypeScript</text>
+  </g>
+  <rect x="316" y="58" width="268" height="172" rx="12" fill="#0B1220" stroke="#1E293B"/>
+  <text x="334" y="86" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#34D399" letter-spacing="0.8">DESIGN &amp; WORKFLOW</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#E2E8F0">
+    <circle cx="338" cy="111" r="3.5" fill="#34D399"/><text x="350" y="116">Figma</text>
+    <circle cx="338" cy="136" r="3.5" fill="#34D399"/><text x="350" y="141">Git</text>
+    <circle cx="338" cy="161" r="3.5" fill="#34D399"/><text x="350" y="166">GitHub</text>
+    <circle cx="338" cy="186" r="3.5" fill="#34D399"/><text x="350" y="191">Responsive UI</text>
+    <circle cx="338" cy="211" r="3.5" fill="#34D399"/><text x="350" y="216">Component-based UI</text>
+  </g>
+  <rect x="604" y="58" width="268" height="172" rx="12" fill="#0B1220" stroke="#1E293B"/>
+  <text x="622" y="86" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#818CF8" letter-spacing="0.8">PROJECT EXPERIENCE</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#E2E8F0">
+    <circle cx="626" cy="111" r="3.5" fill="#818CF8"/><text x="638" y="116">Vercel Deployment</text>
+    <circle cx="626" cy="136" r="3.5" fill="#818CF8"/><text x="638" y="141">Node.js</text>
+    <circle cx="626" cy="161" r="3.5" fill="#818CF8"/><text x="638" y="166">Express</text>
+    <circle cx="626" cy="186" r="3.5" fill="#818CF8"/><text x="638" y="191">MongoDB</text>
+    <circle cx="626" cy="211" r="3.5" fill="#818CF8"/><text x="638" y="216">GitHub Actions</text>
+  </g>
 </svg>
