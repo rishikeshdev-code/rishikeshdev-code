@@ -23,6 +23,10 @@
 ## <img src="https://img.shields.io/badge/01-ABOUT%20ME-FF2948?style=flat-square&labelColor=090506" alt="About me" />
 
 <p align="center">
+  <img src="./assets/Rishikesh_Dubey_Animated.gif" width="76%" alt="Rishikesh Dubey — animated portrait" />
+</p>
+
+<p align="center">
   <strong>Frontend Developer · Creative Builder</strong><br/>
   Building digital experiences with code and creativity.
 </p>
