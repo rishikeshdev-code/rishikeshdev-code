@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="100" viewBox="0 0 1000 100">
+<defs><style>.m{font-family:Consolas,'Courier New',monospace}.pulse{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.35}}</style></defs>
+<rect width="1000" height="100" rx="16" fill="#050506" stroke="#8f1025"/>
+<path d="M24 28H976" stroke="#6f1425"/><path d="M24 72H976" stroke="#6f1425"/>
+<text x="32" y="57" class="m" fill="#ff2948" font-size="19" font-weight="700" letter-spacing="2">CODE / LEARN / BUILD / REPEAT</text>
+<text x="968" y="57" class="m pulse" fill="#f1dfe3" font-size="13" text-anchor="end">LET'S BUILD SOMETHING GREAT  _</text>
+</svg>
