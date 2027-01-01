@@ -61,7 +61,7 @@
   <!-- Intro paragraph -->
   <g class="r1">
     <text x="28" y="86" class="p">I'm <tspan class="b">Rishikesh Dubey</tspan>, a <tspan class="c1">Frontend Developer</tspan> building</text>
-    <text x="28" y="110" class="p">clean, responsive web experiences with <tspan class="c2">HTML, CSS,</text>
+    <text x="28" y="110" class="p">clean, responsive web experiences with <tspan class="c2">HTML, CSS,</tspan></text>
     <text x="28" y="134" class="p"><tspan class="c2">JavaScript, React, TypeScript</tspan>, plus <tspan class="c1">Figma</tspan></text>
     <text x="28" y="158" class="p">for interface design and <tspan class="c3">Git &amp; GitHub</tspan> for version control.</text>
   </g>
