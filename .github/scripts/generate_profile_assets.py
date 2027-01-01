@@ -80,7 +80,7 @@ for y in range(100,181,20): path.append((820,y))
 for x in range(800,79,-20): path.append((x,180))
 for y in range(160,99,-20): path.append((80,y))
 sframes=[]
-for step in range(48):
+for step in range(len(path)+1):
     im=Image.new("RGB",(W,H),BG); dr=ImageDraw.Draw(im)
     for x in range(20,W,20): dr.line((x,55,x,H-20),fill=(27,12,17))
     for y in range(60,H-20,20): dr.line((20,y,W-20,y),fill=(27,12,17))
