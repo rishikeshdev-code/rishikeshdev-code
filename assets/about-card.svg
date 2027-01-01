@@ -60,10 +60,10 @@
 
   <!-- Intro paragraph -->
   <g class="r1">
-    <text x="28" y="86" class="p">I'm <tspan class="b">Rishikesh Dubey</tspan>, an undergraduate <tspan class="c1">Frontend Developer</tspan> from India</text>
-    <text x="28" y="110" class="p">focused on crafting clean, responsive web experiences with <tspan class="c2">HTML5, CSS3,</tspan></text>
-    <text x="28" y="134" class="p"><tspan class="c2">JavaScript, React</tspan>, and <tspan class="c1">Git &amp; GitHub</tspan> — backed by foundational skills</text>
-    <text x="28" y="158" class="p">in <tspan class="c3">Node.js, Express, MongoDB, and Data Tools</tspan>.</text>
+    <text x="28" y="86" class="p">I'm <tspan class="b">Rishikesh Dubey</tspan>, a <tspan class="c1">Frontend Developer</tspan> building</text>
+    <text x="28" y="110" class="p">clean, responsive web experiences with <tspan class="c2">HTML, CSS,</text>
+    <text x="28" y="134" class="p"><tspan class="c2">JavaScript, React, TypeScript</tspan>, plus <tspan class="c1">Figma</tspan></text>
+    <text x="28" y="158" class="p">for interface design and <tspan class="c3">Git &amp; GitHub</tspan> for version control.</text>
   </g>
 
   <line x1="28" y1="180" x2="612" y2="180" stroke="#1E293B" stroke-width="1"/>
@@ -71,17 +71,17 @@
   <!-- Animated bullet rows -->
   <g class="r2">
     <circle cx="34" cy="212" r="4" fill="#38BDF8" class="dot"/>
-    <text x="50" y="217" class="item"><tspan class="lbl">Currently building:</tspan> Interactive React UIs &amp; apps on Vercel &amp; Render.</text>
+    <text x="50" y="217" class="item"><tspan class="lbl">Currently building:</tspan> Responsive interfaces and practical web projects.</text>
   </g>
 
   <g class="r3">
     <circle cx="34" cy="248" r="4" fill="#34D399" class="dot"/>
-    <text x="50" y="253" class="item"><tspan class="lbl">Core strengths:</tspan> HTML5, CSS3, JavaScript (ES6+), React, Git &amp; GitHub.</text>
+    <text x="50" y="253" class="item"><tspan class="lbl">Core strengths:</tspan> HTML, CSS, JavaScript, React, and TypeScript.</text>
   </g>
 
   <g class="r4">
     <circle cx="34" cy="284" r="4" fill="#818CF8" class="dot"/>
-    <text x="50" y="289" class="item"><tspan class="lbl">Exploring:</tspan> Backend APIs, databases, and Python / data tooling.</text>
+    <text x="50" y="289" class="item"><tspan class="lbl">Exploring:</tspan> Figma, Git, and GitHub.</text>
   </g>
 
   <g class="r5">
@@ -94,5 +94,5 @@
     <text x="50" y="361" class="item"><tspan class="lbl">Reach me:</tspan> <tspan class="mail">Rishikeshdubey353@gmail.com</tspan> <tspan fill="#34D399" class="cursor">|</tspan></text>
   </g>
 
-  <text x="28" y="398" class="tag">NEXT UP: TYPESCRIPT · NEXT.JS · TAILWIND CSS</text>
+  <text x="28" y="398" class="tag">FOCUS: FRONTEND DEVELOPMENT · UI DESIGN · WEB PROJECTS</text>
 </svg>
