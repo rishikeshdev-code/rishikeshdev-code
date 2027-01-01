@@ -1,4 +1,5 @@
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageFile
+ImageFile.LOAD_TRUNCATED_IMAGES = True
 import numpy as np, os, math, random
 os.makedirs("dist", exist_ok=True)
 RED=(255,21,56); BG=(5,5,6)
