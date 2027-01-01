@@ -27,6 +27,9 @@ jobs:
             dist/github-snake-red.svg?palette=github-dark&color_snake=%23ff1538&color_dots=%230d1117,%23351018,%237a1027,%23c20d3b,%23ff1538
             dist/github-snake-red-dark.svg?palette=github-dark&color_snake=%23ff536b&color_dots=%23050506,%23210a10,%23510d20,%23a30e2c,%23ff1538
 
+      - name: Fix generated output permissions
+        run: sudo chown -R "$USER":"$USER" dist
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
