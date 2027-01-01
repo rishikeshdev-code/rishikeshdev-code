@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<defs><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#351018" stroke-width="1" opacity=".55"/></pattern><filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1200" height="420" rx="18" fill="#050506"/><rect width="1200" height="420" rx="18" fill="url(#g)"/><path d="M25 25H1175V395H25Z" fill="none" stroke="#ff1538" stroke-opacity=".65"/>
+<path d="M34 65H1166M34 355H1166" stroke="#ff1538" stroke-opacity=".5"/>
+<circle cx="260" cy="210" r="155" fill="#ff1538" opacity=".055"/><circle cx="260" cy="210" r="132" fill="none" stroke="#ff1538" stroke-width="2" stroke-dasharray="4 10" opacity=".6"/>
+<path d="M72 105H145L165 85H355L375 105H445" fill="none" stroke="#ff1538" stroke-width="2" opacity=".65"/>
+<text x="70" y="155" fill="#ff1538" font-family="monospace" font-size="17" letter-spacing="4">FRONTEND DEVELOPER</text>
+<text x="70" y="232" fill="#ff1538" font-family="monospace" font-size="65" font-weight="900" letter-spacing="1">RISHIKESH</text>
+<text x="70" y="300" fill="#ff1538" font-family="monospace" font-size="65" font-weight="900">DUBEY<tspan fill="#f3e8ea">_</tspan></text>
+<text x="72" y="335" fill="#eee9ec" font-family="monospace" font-size="18" letter-spacing="1">BUILDING DIGITAL EXPERIENCES</text>
+<text x="72" y="360" fill="#eee9ec" font-family="monospace" font-size="18" letter-spacing="1">WITH CODE AND CREATIVITY.</text>
+<g font-family="monospace" font-size="14" fill="#f3e8ea"><rect x="720" y="145" width="175" height="42" rx="8" fill="#12070a" stroke="#ff1538"/><text x="807" y="171" text-anchor="middle">FRONTEND DEV</text><rect x="910" y="145" width="205" height="42" rx="8" fill="#12070a" stroke="#ff1538"/><text x="1012" y="171" text-anchor="middle">CREATIVE BUILDER</text><rect x="815" y="202" width="205" height="42" rx="8" fill="#12070a" stroke="#ff1538"/><text x="917" y="228" text-anchor="middle">PROBLEM SOLVER</text></g>
+<path d="M750 295H1125" stroke="#ff1538" stroke-width="2"/><text x="750" y="325" fill="#a99ca0" font-family="monospace" font-size="13" letter-spacing="3">CODE / LEARN / INNOVATE / GROW</text>
+<g fill="#ff1538" filter="url(#glow)"><circle cx="1100" cy="80" r="3"/><circle cx="1130" cy="80" r="3"/><circle cx="1160" cy="80" r="3"/></g>
+</svg>
