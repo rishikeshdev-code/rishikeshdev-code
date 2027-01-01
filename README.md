@@ -1,87 +1,92 @@
-<!-- RISHIKESH DUBEY | CINEMATIC CRIMSON PROFILE -->
+<!-- RISHIKESH DUBEY | CRIMSON DEVELOPER PROFILE -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/rishikeshdev-code/rishikeshdev-code/output/hero-banner.png" width="100%" alt="Rishikesh Dubey cinematic red and black hero banner"/>
+  <img src="https://raw.githubusercontent.com/rishikeshdev-code/rishikeshdev-code/output/hero-banner.png" width="100%" alt="Rishikesh Dubey cinematic crimson and black profile banner"/>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/rishikeshdev-code/rishikeshdev-code/output/portrait-particles.gif" width="38%" alt="Original portrait assembling from red particles"/>
+  <img src="https://raw.githubusercontent.com/rishikeshdev-code/rishikeshdev-code/output/portrait-particles.gif" width="34%" alt="Portrait reveal animation"/>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/rishikeshdev-code/rishikeshdev-code/output/name-animation.gif" width="92%" alt="Rishikesh Dubey animated name reveal"/>
+  <img src="https://raw.githubusercontent.com/rishikeshdev-code/rishikeshdev-code/output/name-animation.gif" width="88%" alt="Animated Rishikesh Dubey name reveal"/>
 </p>
 
 <p align="center">
-  <b>FRONTEND DEVELOPER</b> · <b>CREATIVE BUILDER</b> · <b>PROBLEM SOLVER</b><br/>
-  Building digital experiences with code and creativity.
+  <b>FRONTEND-FOCUSED DEVELOPER</b> · <b>FULL-STACK BUILDER</b> · <b>CREATIVE PROBLEM SOLVER</b><br/>
+  Turning practical ideas into responsive digital experiences.
 </p>
 
 <p align="center">
-  <a href="https://github.com/rishikeshdev-code"><img src="https://img.shields.io/badge/EXPLORE-GITHUB-ff1538?style=for-the-badge&logo=github&logoColor=white&labelColor=080609" alt="Explore GitHub"/></a>
-  <a href="https://campus-fix-flax.vercel.app"><img src="https://img.shields.io/badge/OPEN-CAMPUSFIX-ff1538?style=for-the-badge&logo=vercel&logoColor=white&labelColor=080609" alt="Open CampusFix"/></a>
-  <a href="https://food-fusion-delta.vercel.app"><img src="https://img.shields.io/badge/OPEN-FOODFUSION-ff1538?style=for-the-badge&logo=vercel&logoColor=white&labelColor=080609" alt="Open FoodFusion"/></a>
-</p>
-
----
-
-<p align="center"><img src="./assets/cinematic/git-activity.svg" width="100%" alt="Developer activity overview"/></p>
-
-I'm **Rishikesh Sanjay Dubey**, a frontend-focused developer who enjoys turning ideas into useful digital experiences.
-
-- **Focus:** HTML, CSS, JavaScript, React and TypeScript.
-- **Tools:** Git, GitHub and Figma.
-- **Exploring:** full-stack development, creative interfaces and practical web products.
-
----
-
-<p align="center"><img src="./assets/stack.svg" width="100%" alt="Animated red technology stack"/></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,ts,nodejs,express,mongodb,git,github,figma&theme=dark" alt="HTML, CSS, JavaScript, React, TypeScript, Node.js, Express, MongoDB, Git, GitHub and Figma"/>
+  <a href="https://github.com/rishikeshdev-code"><img src="https://img.shields.io/badge/EXPLORE-GITHUB-ff3655?style=for-the-badge&logo=github&logoColor=white&labelColor=080609" alt="Explore GitHub"/></a>
+  <a href="https://campus-fix-flax.vercel.app/"><img src="https://img.shields.io/badge/VIEW-CAMPUSFIX-ff3655?style=for-the-badge&logo=vercel&logoColor=white&labelColor=080609" alt="View CampusFix"/></a>
+  <a href="https://food-fusion-delta.vercel.app/"><img src="https://img.shields.io/badge/VIEW-FOODFUSION-ff3655?style=for-the-badge&logo=vercel&logoColor=white&labelColor=080609" alt="View FoodFusion"/></a>
 </p>
 
 ---
 
-<p align="center"><img src="./assets/cinematic/projects.svg" width="100%" alt="Featured projects"/></p>
+<p align="center"><img src="./assets/about-panel.svg" width="100%" alt="Animated developer introduction"/></p>
 
-| Project | Description | Links |
+<p align="center"><img src="./assets/cinematic/git-activity.svg" width="100%" alt="Animated development workflow panel"/></p>
+
+---
+
+## TECHNOLOGY STACK
+
+<p align="center"><img src="./assets/stack.svg" width="100%" alt="Animated technology stack panel"/></p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,nodejs,express,mongodb,git,github&theme=dark" alt="HTML, CSS, JavaScript, React, Vite, Node.js, Express, MongoDB, Git and GitHub"/>
+</p>
+
+---
+
+## FEATURED PROJECTS
+
+<p align="center"><img src="./assets/cinematic/projects.svg" width="100%" alt="Animated featured project cards for CampusFix and FoodFusion"/></p>
+
+| Project | What it does | Links |
 |:--|:--|:--|
-| **CampusFix** | Campus issue and complaint platform. | [Repository](https://github.com/rishikeshdev-code/CampusFix) · [Live](https://campus-fix-flax.vercel.app/) |
-| **FoodFusion** | Food ordering web application. | [Repository](https://github.com/rishikeshdev-code/FoodFusion) · [Live](https://food-fusion-delta.vercel.app/) |
+| **CampusFix** | Campus complaint tracking with role-based access, public tracking IDs and email notifications. | [Repository](https://github.com/rishikeshdev-code/CampusFix) · [Live app](https://campus-fix-flax.vercel.app/) |
+| **FoodFusion** | Food ordering app with catalog search, cart and checkout flow, OTP verification and an admin portal. | [Repository](https://github.com/rishikeshdev-code/FoodFusion) · [Live app](https://food-fusion-delta.vercel.app/) |
 
 ---
 
-<p align="center"><img src="./assets/stats.svg" width="100%" alt="Animated GitHub activity visualisation with no hard-coded account totals"/></p>
+## GITHUB ACTIVITY
+
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rishikeshdev-code&show_icons=true&hide_border=true&bg_color=050507&title_color=ff1538&icon_color=ff1538&text_color=eee9ec&ring_color=ff1538" alt="Live GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishikeshdev-code&layout=compact&hide_border=true&bg_color=050507&title_color=ff1538&text_color=eee9ec" alt="Most used languages"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rishikeshdev-code&show_icons=true&hide_border=true&bg_color=050507&title_color=ff3655&icon_color=ff3655&text_color=eee9ec&ring_color=ff3655" alt="Live GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishikeshdev-code&layout=compact&hide_border=true&bg_color=050507&title_color=ff3655&text_color=eee9ec" alt="Most used programming languages"/>
 </p>
+
 <p align="center">
-  <img width="88%" src="https://streak-stats.demolab.com?user=rishikeshdev-code&theme=dark&hide_border=true&background=050507&ring=ff1538&fire=ff1538&currStreakLabel=ff1538&sideLabels=eee9ec&dates=aaa0a5" alt="GitHub contribution streak"/>
+  <img width="88%" src="https://streak-stats.demolab.com?user=rishikeshdev-code&theme=dark&hide_border=true&background=050507&ring=ff3655&fire=ff3655&currStreakLabel=ff3655&sideLabels=eee9ec&dates=aaa0a5" alt="GitHub contribution streak"/>
 </p>
+
+<p align="center"><img src="./assets/stats.svg" width="100%" alt="Animated crimson GitHub statistics panel"/></p>
 
 ---
 
-<p align="center"><b>CONTRIBUTION SERPENT / RED EDITION</b></p>
+## CONTRIBUTION ANIMATIONS
+
+<p align="center"><b>CONTRIBUTION SERPENT / CRIMSON EDITION</b></p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/rishikeshdev-code/rishikeshdev-code/output/github-snake-red-dark.svg" width="100%" alt="Animated red GitHub contribution snake"/>
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/rishikeshdev-code/rishikeshdev-code/output/snake-game.gif" width="100%" alt="Animated red arcade snake loop"/>
+  <img src="https://raw.githubusercontent.com/rishikeshdev-code/rishikeshdev-code/output/snake-game.gif" width="100%" alt="Animated arcade snake game"/>
 </p>
 
 ---
 
-<p align="center"><img src="./assets/contact-panel.svg" width="100%" alt="Contact panel — send a message or discuss a collaboration"/></p>
+## CONNECT
+
+<p align="center"><img src="./assets/contact-panel.svg" width="100%" alt="Animated contact terminal"/></p>
+
 <p align="center">
-  <a href="mailto:Rishikeshdubey353@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SEND_A_MESSAGE-ff1538?style=for-the-badge&logo=gmail&logoColor=white&labelColor=080609" alt="Send an email"/></a>
-  ·
-  <a href="https://github.com/rishikeshdev-code">GITHUB</a>
-  ·
-  <a href="https://campus-fix-flax.vercel.app">CAMPUSFIX</a>
-  ·
-  <a href="https://food-fusion-delta.vercel.app">FOODFUSION</a>
+  <a href="mailto:Rishikeshdubey353@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SEND_A_MESSAGE-ff3655?style=for-the-badge&logo=gmail&logoColor=white&labelColor=080609" alt="Send an email"/></a>
+  <a href="https://github.com/rishikeshdev-code"><img src="https://img.shields.io/badge/GITHUB-VISIT_PROFILE-ff3655?style=for-the-badge&logo=github&logoColor=white&labelColor=080609" alt="Visit GitHub profile"/></a>
 </p>
 
-<p align="center"><img src="./assets/red-profile-footer.svg" width="100%" alt="Code, learn, build, repeat"/></p>
+<p align="center"><img src="./assets/red-profile-footer.svg" width="100%" alt="Animated code learn build repeat footer"/></p>
 
-<!-- Contribution snake and animated profile assets are generated by GitHub Actions and published to the output branch. -->
+<!-- Animated assets are refreshed by the GitHub Actions workflow. -->
