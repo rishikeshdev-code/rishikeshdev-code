@@ -7,7 +7,7 @@ def first_frame(path, size=None):
     if size: im.thumbnail(size, Image.Resampling.LANCZOS)
     return im
 # Build a wide hero from the repository's existing portrait asset; no substitute face is used.
-portrait=first_frame("assets/Rishikesh_Dubey_Animated.gif", (520,520))
+portrait=first_frame("assets/profile-portrait.jpg", (520,520))
 W,H=1600,540
 canvas=Image.new("RGB",(W,H),BG)
 # dark grid
@@ -35,7 +35,7 @@ for i,label in enumerate(["FRONTEND DEVELOPER","CREATIVE BUILDER","PROBLEM SOLVE
     d.text((x+15,460),label,font=ImageFont.truetype(font_path,13),fill=(238,233,236))
 canvas.save("dist/hero-banner.png", optimize=True)
 # Particle assembly/disassembly from the actual existing animated portrait.
-im=first_frame("assets/Rishikesh_Dubey_Animated.gif",(360,360)).resize((360,360),Image.Resampling.LANCZOS)
+im=first_frame("assets/profile-portrait.jpg",(360,360)).resize((360,360),Image.Resampling.LANCZOS)
 arr=np.array(im); mask=arr.max(axis=2)>28
 yy,xx=np.where(mask); rng=np.random.default_rng(2027)
 N=min(16000,len(xx)); ids=rng.choice(len(xx),N,replace=False)
