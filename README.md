@@ -1,18 +1,14 @@
 <!-- RISHIKESH DUBEY | CINEMATIC CRIMSON PROFILE -->
 <p align="center">
-  <img src="./assets/hero-banner-3d.gif" width="100%" alt="Original cinematic red and black developer banner" />
+  <img src="https://raw.githubusercontent.com/rishikeshdev-code/rishikeshdev-code/output/hero-banner.png" width="100%" alt="Rishikesh Dubey cinematic red and black hero banner"/>
 </p>
 
 <p align="center">
-  <img src="./assets/cinematic/hero-banner.svg" width="100%" alt="Rishikesh Dubey cinematic developer identity" />
+  <img src="https://raw.githubusercontent.com/rishikeshdev-code/rishikeshdev-code/output/portrait-particles.gif" width="42%" alt="Original portrait assembling from red particles"/>
 </p>
 
 <p align="center">
-  <img src="./assets/Rishikesh_Dubey_Animated.gif" width="54%" alt="Rishikesh Dubey portrait animation" />
-</p>
-
-<p align="center">
-  <img src="./assets/cinematic/name-animation.svg" width="92%" alt="Animated Rishikesh Dubey name reveal" />
+  <img src="https://raw.githubusercontent.com/rishikeshdev-code/rishikeshdev-code/output/name-animation.gif" width="92%" alt="Rishikesh Dubey animated name reveal"/>
 </p>
 
 <p align="center">
@@ -70,7 +66,7 @@ I'm **Rishikesh Sanjay Dubey**, a frontend-focused developer who enjoys turning 
   <img src="https://raw.githubusercontent.com/rishikeshdev-code/rishikeshdev-code/output/github-snake-red.svg" width="100%" alt="Animated red GitHub contribution snake"/>
 </p>
 <p align="center">
-  <img src="./assets/cinematic/snake-game.svg" width="100%" alt="Separate red arcade snake animation"/>
+  <img src="https://raw.githubusercontent.com/rishikeshdev-code/rishikeshdev-code/output/snake-game.gif" width="100%" alt="Separate animated red arcade snake loop"/>
 </p>
 
 ---
