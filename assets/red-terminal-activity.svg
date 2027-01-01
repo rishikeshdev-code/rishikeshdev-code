@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#351018" stroke-width="1" opacity=".55"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <style>
+    .mono{font-family:Consolas,'Courier New',monospace}.muted{fill:#9b8589}.red{fill:#ff2948}
+    .node{animation:pulse 2.4s ease-in-out infinite}.n2{animation-delay:.4s}.n3{animation-delay:.8s}.n4{animation-delay:1.2s}
+    .cursor{animation:blink 1s steps(2,start) infinite}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+    @keyframes blink{to{opacity:0}}
+  </style>
+</defs>
+<rect width="1000" height="300" rx="18" fill="#050506" stroke="#8f1025"/>
+<rect width="1000" height="300" rx="18" fill="url(#grid)"/>
+<path d="M24 58H976" stroke="#6f1425"/>
+<circle cx="32" cy="31" r="5" fill="#ff2948"/><circle cx="50" cy="31" r="5" fill="#a9162d"/><circle cx="68" cy="31" r="5" fill="#55101d"/>
+<text x="92" y="36" class="mono red" font-size="16" font-weight="700" letter-spacing="2">GIT LOG --GRAPH</text>
+<text x="974" y="36" class="mono muted" font-size="12" text-anchor="end">RISHIKESH / DEVELOPMENT TRACE</text>
+<path d="M80 91V252" stroke="#ff2948" stroke-width="2" opacity=".7"/>
+<path d="M80 124H112V159H80M80 193H112V228H80" fill="none" stroke="#ff2948" stroke-width="2" opacity=".5"/>
+<g filter="url(#glow)">
+ <circle class="node" cx="80" cy="91" r="6" fill="#ff2948"/><circle class="node n2" cx="80" cy="124" r="5" fill="#ff2948"/>
+ <circle class="node n3" cx="112" cy="159" r="5" fill="#ff2948"/><circle class="node n4" cx="80" cy="193" r="5" fill="#ff2948"/>
+ <circle class="node n2" cx="112" cy="228" r="5" fill="#ff2948"/><circle cx="80" cy="252" r="5" fill="#ff2948"/>
+</g>
+<g class="mono" font-size="16">
+ <text x="140" y="97" fill="#ff536b">01</text><text x="180" y="97" fill="#f3e8ea">Building creative web experiences</text><text x="950" y="97" text-anchor="end" class="muted">PROFILE</text>
+ <text x="140" y="130" fill="#ff536b">02</text><text x="180" y="130" fill="#f3e8ea">Developing real-world projects</text><text x="950" y="130" text-anchor="end" class="muted">PROJECTS</text>
+ <text x="140" y="165" fill="#ff536b">03</text><text x="180" y="165" fill="#f3e8ea">Learning React and TypeScript</text><text x="950" y="165" text-anchor="end" class="muted">LEARNING</text>
+ <text x="140" y="199" fill="#ff536b">04</text><text x="180" y="199" fill="#f3e8ea">Practising Git and GitHub workflows</text><text x="950" y="199" text-anchor="end" class="muted">WORKFLOW</text>
+ <text x="140" y="234" fill="#ff536b">05</text><text x="180" y="234" fill="#f3e8ea">Exploring better UI and user experiences</text><text x="950" y="234" text-anchor="end" class="muted">CRAFT</text>
+</g>
+<path d="M24 270H976" stroke="#6f1425"/>
+<text x="30" y="289" class="mono muted" font-size="11">STATUS: ALWAYS BUILDING</text><text x="970" y="289" class="mono red cursor" font-size="11" text-anchor="end">_</text>
+</svg>
