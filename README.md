@@ -20,12 +20,16 @@
 
 ### 👋 About Me
 
-<p align="center">
-  <img src="./assets/Rishikesh_Dubey_Animated.gif?v=1" width="100%" alt="Rishikesh Dubey — Animated Mosaic Portrait" />
-</p>
+<table align="center" width="100%" bgcolor="#000000" cellpadding="10" cellspacing="0">
+  <tr>
+    <td align="center" bgcolor="#000000">
+      <img src="./assets/Rishikesh_Dubey_Animated.gif?v=1" width="92%" alt="Rishikesh Dubey — Animated Mosaic Portrait" />
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <a href="mailto:Rishikeshdubey353@gmail.com"><img src="./assets/about-card.svg?v=14" width="100%" alt="About Rishikesh Dubey" /></a>
+  <img src="./assets/about-card.svg?v=15" width="100%" alt="About Rishikesh Dubey" />
 </p>
 
 ---
@@ -45,7 +49,7 @@
 ### 🧰 Tech Stack
 
 <p align="center">
-  <img src="./assets/tech-stack.svg?v=12" width="100%" alt="Frontend skills, design tools, and project technologies" />
+  <img src="./assets/tech-stack.svg?v=13" width="100%" alt="Frontend skills, design tools, and project technologies" />
 </p>
 
 ---
@@ -53,7 +57,7 @@
 ### ⚡ Highlights
 
 <p align="center">
-  <img src="./assets/highlights-card.svg?v=14" width="100%" alt="Project and career highlights" />
+  <img src="./assets/highlights-card.svg?v=15" width="100%" alt="Project and career highlights" />
 </p>
 
 <p align="center">
