@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:Rishikeshdubey353@gmail.com"><img src="https://img.shields.io/badge/CONTACT-EMAIL-ff2948?style=for-the-badge&logo=gmail&logoColor=white&labelColor=080609" alt="Email" /></a>
+  <a href="https://github.com/rishikeshdev-code"><img src="https://img.shields.io/badge/CONTACT-GITHUB-ff2948?style=for-the-badge&logo=github&logoColor=white&labelColor=080609" alt="Contact via GitHub" /></a>
   <a href="https://github.com/rishikeshdev-code"><img src="https://img.shields.io/badge/GITHUB-RISHIKESHDEV--CODE-ff2948?style=for-the-badge&logo=github&logoColor=white&labelColor=080609" alt="GitHub" /></a>
   <a href="https://campus-fix-flax.vercel.app"><img src="https://img.shields.io/badge/LIVE-CAMPUSFIX-ff2948?style=for-the-badge&logo=vercel&logoColor=white&labelColor=080609" alt="CampusFix" /></a>
   <a href="https://food-fusion-delta.vercel.app"><img src="https://img.shields.io/badge/LIVE-FOODFUSION-ff2948?style=for-the-badge&logo=vercel&logoColor=white&labelColor=080609" alt="FoodFusion" /></a>
