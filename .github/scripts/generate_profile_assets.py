@@ -38,7 +38,7 @@ canvas.save("dist/hero-banner.png", optimize=True)
 im=first_frame("assets/Rishikesh_Dubey_Animated.gif",(360,360)).resize((360,360),Image.Resampling.LANCZOS)
 arr=np.array(im); mask=arr.max(axis=2)>28
 yy,xx=np.where(mask); rng=np.random.default_rng(2027)
-N=min(5200,len(xx)); ids=rng.choice(len(xx),N,replace=False)
+N=min(16000,len(xx)); ids=rng.choice(len(xx),N,replace=False)
 target=np.stack([xx[ids],yy[ids]],axis=1).astype(float); colors=arr[yy[ids],xx[ids]]
 start=np.stack([rng.uniform(-60,420,N),rng.uniform(-60,420,N)],axis=1)
 frames=[]
@@ -54,7 +54,7 @@ for mode,t in seq:
     fd=ImageDraw.Draw(frame)
     for (px,py),c in zip(pos,colors):
         if -2<=px<362 and -2<=py<362:
-            fd.rectangle((int(px),int(py),int(px)+1,int(py)+1),fill=(int(c[0]),int(c[1]),int(c[2]),alpha))
+            fd.rectangle((int(px),int(py),int(px)+2,int(py)+2),fill=(int(c[0]),int(c[1]),int(c[2]),alpha))
     frames.append(frame.convert("RGB").quantize(colors=112,method=Image.Quantize.FASTOCTREE))
 frames[0].save("dist/portrait-particles.gif",save_all=True,append_images=frames[1:],duration=65,loop=0,optimize=True,disposal=2)
 # Independent name reveal
