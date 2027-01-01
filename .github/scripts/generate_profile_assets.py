@@ -46,7 +46,7 @@ seq=[("in",i/29) for i in range(30)]+[("hold",1) for _ in range(10)]+[("out",i/2
 for mode,t in seq:
     if mode=="in": e=t*t*(3-2*t); pos=start*(1-e)+target*e; alpha=255
     elif mode=="hold": pos=target; alpha=255
-    else: e=t*t*(3-2*t); pos=target*(1-e)+start*e; alpha=int(255*(1-t))
+    else: e=t*t*(3-2*t); pos=target*(1-e)+start*e; alpha=255
     frame=Image.new("RGBA",(360,360),(0,0,0,255))
     glow=Image.new("RGBA",(360,360),(0,0,0,0)); gd=ImageDraw.Draw(glow)
     gd.ellipse((70,35,290,330),fill=(255,21,56,int(alpha*.10)))
