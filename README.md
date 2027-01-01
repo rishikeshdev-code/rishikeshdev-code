@@ -78,3 +78,5 @@ I'm **Rishikesh Sanjay Dubey**, a frontend-focused developer who enjoys turning 
   <a href="https://campus-fix-flax.vercel.app">CAMPUSFIX</a> ·
   <a href="https://food-fusion-delta.vercel.app">FOODFUSION</a>
 </p>
+
+<!-- profile animation pipeline: generated assets are published to the output branch -->
