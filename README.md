@@ -85,7 +85,7 @@ I’m **Rishikesh Sanjay Dubey**, a frontend-focused developer who enjoys turnin
 ---
 
 <p align="center">
-  <img src="./assets/snake-cyber.svg" width="100%" alt="GitHub contribution animation artwork" />
+  <img src="https://ghchart.rshah.org/ff2948/rishikeshdev-code" width="100%" alt="Live GitHub contribution calendar" />
 </p>
 
 <p align="center">
